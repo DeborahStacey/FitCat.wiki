@@ -1,3 +1,5 @@
+Portions of these instructions assume you are using macOS and `brew`. Otherwise, see [React Native's documentation](https://facebook.github.io/react-native/docs/getting-started.html) on how to get set up with Node and Watchman.
+
 # First time
 
 1. Make sure Xcode is installed (e.g. from the Mac App Store)
