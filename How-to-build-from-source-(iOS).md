@@ -1,0 +1,18 @@
+# First time
+
+1. Make sure Xcode is installed (e.g. from the Mac App Store)
+2. git clone https://github.com/GuelphOntologyTeam/FitCat
+3. cd FitCat
+4. brew install node
+5. brew install watchman
+6. npm install -g react-native-cli
+7. npm install
+8. react-native run-ios
+
+# Following times
+
+cd to the previously cloned repo and run:
+
+1. git pull
+2. npm install
+3. react-native run-ios
